@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="一个简洁的静态个人站点，可自由替换内容。">
+  <title>我的静态站</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">S</span>
+        <span>我的静态站</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#works">作品</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">HELLO, WORLD · 静态站点</p>
+        <h1>把想法<br><span class="gradient-text">放到网上</span></h1>
+        <p class="hero-desc">
+          纯 HTML / CSS / JavaScript 构建，零框架、零依赖，部署在 GitHub Pages。
+          修改 <code>index.html</code> 里的内容并 push，网站就会自动更新。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品</a>
+          <a class="btn btn-ghost" href="#contact">联系我</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label">01 / ABOUT</p>
+        <h2 class="section-title">关于这个站</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>这里可以放你的自我介绍、项目说明或任何想公开展示的内容。</p>
+            <p>
+              整站只有一个页面、三个静态文件，加载快、免维护、无服务器成本。
+              想换配色改 <code>styles.css</code> 顶部的变量即可。
+            </p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><strong>3</strong><span>静态文件</span></div>
+            <div class="stat"><strong>0</strong><span>运行费用</span></div>
+            <div class="stat"><strong>∞</strong><span>可塑性</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品 -->
+    <section class="section section-alt" id="works">
+      <div class="container">
+        <p class="section-label">02 / WORKS</p>
+        <h2 class="section-title">作品展示</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon">✦</div>
+            <h3>项目一</h3>
+            <p>在这里介绍你的第一个项目：做了什么、用了什么技术、亮点在哪。</p>
+            <span class="card-tag">示例内容 · 可替换</span>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">◈</div>
+            <h3>项目二</h3>
+            <p>复制这个卡片块就能增加新作品，布局会自动适配手机和桌面。</p>
+            <span class="card-tag">示例内容 · 可替换</span>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">◎</div>
+            <h3>项目三</h3>
+            <p>需要放图片时，把图片文件放进 <code>assets/</code> 目录再引用即可。</p>
+            <span class="card-tag">示例内容 · 可替换</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="section-label">03 / CONTACT</p>
+        <h2 class="section-title">保持联系</h2>
+        <p class="contact-desc">把下面的链接换成你的邮箱或社交主页。</p>
+        <a class="btn btn-primary" href="mailto:you@example.com">发送邮件</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> 我的静态站</span>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
